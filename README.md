@@ -15,13 +15,11 @@ The project demonstrates how to build AI agents using **Ollama, LangChain, and l
 The Calculator Agent uses an AI model to understand mathematical requests and automatically performs calculations using the Windows Calculator.
 
 **File:**
-
 ```text
 calculator_agent.py
 ```
 
 Example:
-
 ```text
 Calculate 25 times 4
 ```
@@ -40,7 +38,6 @@ The Multi-Tool Agent provides several tools:
 - 💻 System Information
 
 **File:**
-
 ```text
 multi_tool_agent.py
 ```
@@ -57,7 +54,6 @@ Available tools:
 - 🧠 Memory Search Tool
 
 Example:
-
 ```text
 My name is Chanu
 ```
@@ -65,7 +61,6 @@ My name is Chanu
 The agent can later retrieve stored information.
 
 **File:**
-
 ```text
 memory_agent.py
 ```
@@ -94,7 +89,6 @@ The agent:
 6. Uses the LLM to generate answers based on the retrieved context.
 
 **File:**
-
 ```text
 rag_agent.py
 ```
@@ -120,8 +114,8 @@ rag_agent.py
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd Lab6_AI_Agents
+git clone https://github.com/DharmathilakaRCC/AI_Agents.git
+cd AI_Agents
 ```
 
 ### 2. Create a virtual environment
@@ -187,7 +181,7 @@ python rag_agent.py
 ## 📂 Project Structure
 
 ```text
-Lab6_AI_Agents/
+AI_Agents/
 │
 ├── calculator_agent.py
 ├── multi_tool_agent.py
@@ -195,7 +189,6 @@ Lab6_AI_Agents/
 ├── rag_agent.py
 │
 ├── data/
-│   └── University_Document.pdf
 │
 ├── requirements.txt
 ├── .gitignore
